@@ -51,7 +51,8 @@ Scripts/run.sh
 
 ## 版本控制
 
-- 主分支 `main`；开源后远端为 GitHub。
+- 主分支 `main`；远端 `origin` 指向 `git@github.com:Youmin7025/ReadExplain.git`。
+- 公开仓库：<https://github.com/Youmin7025/ReadExplain>
 - `.gitignore` 排除 `.build/`、`DerivedData/`、`.swiftpm/`、`.DS_Store`、Xcode 用户状态与本地密钥／日志。
 - 提交信息用中文或英文均可，说明改动与验证方式。
 
