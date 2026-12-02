@@ -4,7 +4,7 @@ A small macOS menu bar app for reading academic English: select a word or phrase
 
 选中英文即可朗读，`Option + E` 在屏幕右上角弹出解释浮窗；可选接入 DeepSeek／OpenAI 等 LLM 生成学术解释。
 
-<!-- Screenshot: add docs/images/screenshot.png and reference it here. -->
+![ReadExplain explanation panel](docs/images/screenshot.png)
 
 ## Features
 
