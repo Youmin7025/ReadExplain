@@ -1,0 +1,19 @@
+# 构建产物
+.build/
+DerivedData/
+.swiftpm/
+
+# macOS 与编辑器
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+# 本地密钥与日志，禁止入库
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.enc
+*.log
+api-key-*
