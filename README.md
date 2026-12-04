@@ -1,6 +1,6 @@
 # ReadExplain（朗读和解释）
 
-macOS 菜单栏英文阅读辅助工具：选中英文单词或短语即可朗读，按 `Option + E` 在屏幕右上角弹出结合上下文的解释浮窗。可选接入 DeepSeek、OpenAI 及其他 OpenAI 兼容服务，用自定义提示词生成学术解释。
+macOS 菜单栏英文阅读辅助工具：选中英文单词或短语即可朗读，按 `Option + E` 在屏幕右上角弹出结合上下文的解释浮窗。朗读使用 macOS 原生英文语音（AVSpeechSynthesizer），离线可用；解释可选接入 DeepSeek、OpenAI 及其他 OpenAI 兼容服务，用自定义提示词生成学术解释。
 
 [English](README.en.md)
 
@@ -9,6 +9,8 @@ macOS 菜单栏英文阅读辅助工具：选中英文单词或短语即可朗�
 ## 功能
 
 - 选中英文即可朗读，不打开窗口。
+- 朗读调用 macOS 原生语音合成（AVSpeechSynthesizer），不依赖网络或第三方 TTS 服务。
+- 默认锁定英文发音（en-US / en-GB / en-AU），可在设置中切换朗读语言。
 - 按 `Option + E` 在屏幕右上角弹出解释浮窗。
 - 浮窗保持置顶，点击外部或按任意键关闭。
 - 默认中文菜单与设置，可在设置中切换英文。

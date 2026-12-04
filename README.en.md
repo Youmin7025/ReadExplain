@@ -2,7 +2,7 @@
 
 [中文](README.md) | English
 
-A small macOS menu bar app for reading academic English: select a word or phrase, hear it spoken, and get a contextual explanation in the top-right corner. Optional LLM integration (DeepSeek, OpenAI, and other OpenAI-compatible providers) with a user-editable prompt.
+A small macOS menu bar app for reading academic English: select a word or phrase, hear it spoken, and get a contextual explanation in the top-right corner. Speech uses macOS native English voices (AVSpeechSynthesizer) and works offline; explanations optionally use DeepSeek, OpenAI, or other OpenAI-compatible providers with a user-editable prompt.
 
 选中英文即可朗读，`Option + E` 在屏幕右上角弹出解释浮窗；可选接入 DeepSeek／OpenAI 等 LLM 生成学术解释。
 
@@ -11,6 +11,8 @@ A small macOS menu bar app for reading academic English: select a word or phrase
 ## Features
 
 - Speak selected English text without opening a window.
+- Uses macOS native speech synthesis (AVSpeechSynthesizer) — no network or third-party TTS service.
+- Defaults to an English voice (en-US / en-GB / en-AU); the reading language can be changed in Settings.
 - Show an explanation panel in the top-right corner with `Option + E`.
 - Keep the explanation panel on top until you click outside it or type any key.
 - Use Chinese as the default menu/settings language, with an English switch in Settings.
